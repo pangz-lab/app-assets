@@ -2,7 +2,7 @@
     "app": {
         "releasedDate": "2026-12-05T12:48:00",
         "latestVersion": "6.1.0",
-        "required": false,
+        "required": true,
         "changelog": [
             "Added support for VerusHash v2.3",
             "1 new CPU-specific optimized miner build support - oryon1"
