@@ -613,6 +613,7 @@
   "tools.speed_ms": "{ms} ms",
   "tools.community": "Communauté",
   "tools.app_builds": "Builds de l'app",
+  "app.share_message": "Votre ancien téléphone peut encore rapporter.\n\nVerusMiner utilise son processeur pour miner la monnaie Verus.\n\nL'installation se fait en 3 étapes simples. Téléchargez, lancez et gagnez.\n\n{url}",
   "tools.need_help": "Besoin d'aide ?",
   "tools.download": "TÉLÉCHARGER",
   "update.latest": "Dernière",

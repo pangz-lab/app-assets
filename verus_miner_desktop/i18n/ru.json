@@ -613,6 +613,7 @@
   "tools.speed_ms": "{ms} мс",
   "tools.community": "Сообщество",
   "tools.app_builds": "Сборки приложения",
+  "app.share_message": "Старый телефон всё ещё может приносить доход.\n\nVerusMiner добывает монету Verus на его процессоре.\n\nНастройка занимает 3 простых шага. Скачайте, запустите и зарабатывайте.\n\n{url}",
   "tools.need_help": "Нужна помощь?",
   "tools.download": "СКАЧАТЬ",
   "update.latest": "Последняя",

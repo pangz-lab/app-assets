@@ -613,6 +613,7 @@
   "tools.speed_ms": "{ms} मि.से.",
   "tools.community": "समुदाय",
   "tools.app_builds": "ऐप बिल्ड",
+  "app.share_message": "पुराना फ़ोन अब भी कमा सकता है।\n\nVerusMiner उसके CPU से Verus कॉइन माइन करता है।\n\nसेटअप 3 आसान चरणों में हो जाता है। डाउनलोड करें, चलाएँ और कमाएँ।\n\n{url}",
   "tools.need_help": "मदद चाहिए?",
   "tools.download": "डाउनलोड",
   "update.latest": "नवीनतम",

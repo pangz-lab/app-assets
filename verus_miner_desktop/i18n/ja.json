@@ -613,6 +613,7 @@
   "tools.speed_ms": "{ms} ms",
   "tools.community": "コミュニティ",
   "tools.app_builds": "アプリのビルド",
+  "app.share_message": "古いスマホでも、まだ稼げます。\n\nVerusMiner は CPU で Verus コインをマイニングします。\n\n設定は 3 つの簡単な手順です。ダウンロード、起動、そして稼ぐ。\n\n{url}",
   "tools.need_help": "ヘルプが必要ですか？",
   "tools.download": "ダウンロード",
   "update.latest": "最新",

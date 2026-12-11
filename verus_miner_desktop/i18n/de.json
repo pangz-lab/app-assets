@@ -613,6 +613,7 @@
   "tools.speed_ms": "{ms} ms",
   "tools.community": "Gemeinschaft",
   "tools.app_builds": "App-Builds",
+  "app.share_message": "Dein altes Handy kann weiter etwas verdienen.\n\nVerusMiner nutzt seine CPU, um Verus Coin zu minen.\n\nDie Einrichtung geht in 3 einfachen Schritten. Herunterladen, starten und verdienen.\n\n{url}",
   "tools.need_help": "Hilfe nötig?",
   "tools.download": "HERUNTERLADEN",
   "update.latest": "Neueste",

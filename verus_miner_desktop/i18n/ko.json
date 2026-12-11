@@ -613,6 +613,7 @@
   "tools.speed_ms": "{ms} ms",
   "tools.community": "커뮤니티",
   "tools.app_builds": "앱 빌드",
+  "app.share_message": "오래된 휴대폰으로도 아직 벌 수 있습니다.\n\nVerusMiner는 CPU로 Verus 코인을 채굴합니다.\n\n설정은 간단한 3단계입니다. 다운로드하고, 실행하고, 벌어 보세요.\n\n{url}",
   "tools.need_help": "도움이 필요하신가요?",
   "tools.download": "다운로드",
   "update.latest": "최신",

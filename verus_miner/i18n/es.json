@@ -613,6 +613,7 @@
   "tools.speed_ms": "{ms} ms",
   "tools.community": "Comunidad",
   "tools.app_builds": "Compilaciones de la app",
+  "app.share_message": "Tu teléfono antiguo todavía puede generar ingresos.\n\nVerusMiner usa su CPU para minar la moneda Verus.\n\nLa configuración se hace en 3 pasos sencillos. Descarga, ejecuta y genera ingresos.\n\n{url}",
   "tools.need_help": "¿Necesitas ayuda?",
   "tools.download": "DESCARGAR",
   "update.latest": "Última",

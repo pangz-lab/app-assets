@@ -613,6 +613,7 @@
   "tools.speed_ms": "{ms} md",
   "tools.community": "Komunitas",
   "tools.app_builds": "Build aplikasi",
+  "app.share_message": "Ponsel lama Anda masih bisa menghasilkan.\n\nVerusMiner memakai CPU-nya untuk menambang koin Verus.\n\nPenyiapan cukup 3 langkah mudah. Unduh, jalankan, dan hasilkan.\n\n{url}",
   "tools.need_help": "Butuh bantuan?",
   "tools.download": "UNDUH",
   "update.latest": "Terbaru",

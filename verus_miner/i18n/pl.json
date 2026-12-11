@@ -613,6 +613,7 @@
   "tools.speed_ms": "{ms} ms",
   "tools.community": "Społeczność",
   "tools.app_builds": "Buildy aplikacji",
+  "app.share_message": "Stary telefon nadal może zarabiać.\n\nVerusMiner kopie monetę Verus na jego procesorze.\n\nKonfiguracja to 3 proste kroki. Pobierz, uruchom i zarabiaj.\n\n{url}",
   "tools.need_help": "Potrzebujesz pomocy?",
   "tools.download": "POBIERZ",
   "update.latest": "Najnowsza",

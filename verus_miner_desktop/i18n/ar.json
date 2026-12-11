@@ -613,6 +613,7 @@
   "tools.speed_ms": "{ms} مللي ثانية",
   "tools.community": "المجتمع",
   "tools.app_builds": "إصدارات التطبيق",
+  "app.share_message": "هاتفك القديم ما زال قادرًا على الكسب.\n\nيستخدم VerusMiner معالجه لتعدين عملة Verus.\n\nيتم الإعداد في 3 خطوات سهلة. نزّل، شغّل، واكسب.\n\n{url}",
   "tools.need_help": "تحتاج مساعدة؟",
   "tools.download": "تنزيل",
   "update.latest": "الأحدث",

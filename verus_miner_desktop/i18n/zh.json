@@ -613,6 +613,7 @@
   "tools.speed_ms": "{ms} 毫秒",
   "tools.community": "社区",
   "tools.app_builds": "应用构建",
+  "app.share_message": "旧手机仍然可以赚取收益。\n\nVerusMiner 使用它的 CPU 挖掘 Verus 币。\n\n设置只需 3 个简单步骤。下载、运行、赚取。\n\n{url}",
   "tools.need_help": "需要帮助？",
   "tools.download": "下载",
   "update.latest": "最新",

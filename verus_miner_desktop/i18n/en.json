@@ -613,6 +613,7 @@
   "tools.speed_ms": "{ms} ms",
   "tools.community": "Community",
   "tools.app_builds": "App Builds",
+  "app.share_message": "Your old phone can still earn.\n\nVerusMiner uses its CPU to mine Verus coin.\n\nSetup can be done in 3 easy steps. Download, run and earn.\n\n{url}",
   "tools.need_help": "Need help?",
   "tools.download": "Download",
   "update.latest": "Latest",
