@@ -1,12 +1,15 @@
 {
     "app": {
-        "releasedDate": "2026-12-05T15:26:00",
-        "latestVersion": "6.2.0",
-        "required": true,
+        "releasedDate": "2026-12-12T11:14:48",
+        "latestVersion": "6.3.0",
+        "required": false,
         "changelog": [
-            "Added support for VerusHash v2.3",
-            "1 new CPU-specific optimized miner build support - oryon1",
-            "Fix for frozen mining for some devices"
+            "Update miner to enable the connection to the vipor mining pool",
+            "Added solopool to the pool selection list",
+            "Added 'App builds' feature for easy CPU build download",
+            "Refinement of some UI components theme and menu",
+            "Added APH in the reporting card in the Home screen",
+            "Added share button so app can easily be shared"
         ]
     },
     "guides": {
@@ -164,16 +167,16 @@
     },
     "announcements": [
         {
-            "id": "verusminer-v6-2-0",
+            "id": "verusminer-v6-3-0",
             "source": "Official",
-            "title": "VerusMiner v6.2.0 fixes a frozen miner",
-            "description": "v6.2.0 is released with a fix for mining that freezes on some phones. Use v6.2.0 instead of v6.1.0.",
+            "title": "VerusMiner v6.3.0 - Added support to some mining pools + new features and minor UI improvements",
+            "description": "Added some changes to enable the connection to the vipor pool as well as some new feature and minor UI improvements.",
             "contentType": "html",
-            "content": "<h1>VerusMiner v6.2.0 fixes a frozen miner</h1><p>\n</p><p>Thanks for mining with us. <strong>v6.2.0 is released.</strong> It fixes mining that freezes on some phones. Use v6.2.0 instead of v6.1.0.</p><p>\n\n</p><h2>Fix for a frozen miner</h2><p>\n</p><p>On some devices <strong>v6.1.0</strong> starts a session and then the miner freezes. <strong>v6.2.0 fixes that.</strong> Install v6.2.0 and mine with that build instead of staying on v6.1.0.</p><p>\n\n</p><h2>Required to keep mining</h2><p>\n</p><p><strong>v6.2.0</strong> is also the version to use so pools keep accepting work. Without a current VerusHash v2.3 build, <strong>all solutions sent to any pool are rejected</strong>.</p><p>\n\n</p><p>Older VerusMiner releases, including v6.0.0, can no longer get shares accepted. Pools reject the work because it is not VerusHash v2.3. v6.1.0 already uses VerusHash v2.3, but it is the version that freezes on some phones. Update to v6.2.0, then start mining again.</p><p>\n\n</p><h2>What's new</h2><p>\n\n</p><h2>VerusHash v2.3</h2><p>\n</p><p>VerusMiner now supports <strong>VerusHash v2.3</strong>. This is the hash the Verus network expects. Mining with an older app sends solutions every pool rejects.</p><p>\n\n</p><h2>New CPU-specific optimized miner build</h2><p>\n</p><p>One new optimized build is included. It uses the same short-tag naming as the other CPU builds.</p><p>\n\n</p><ul>\n<li><code>oryon1</code> &mdash; Oryon</li>\n</ul><p>\n\n</p><p>The in-app recommender maps Qualcomm Oryon parts to <code>oryon1</code>. That covers Snapdragon 8 Elite and Snapdragon 8 Elite Gen 5, which share the <code>oryon-1</code> tune. Other CPUs keep their existing tags. Unknown CPUs still fall back to <code>gen</code>.</p><p>\n\n</p><h2>After updating</h2><p>\n\n</p><ul>\n<li>Install <strong>v6.2.0</strong> instead of v6.1.0. v6.2.0 is the release with the frozen-miner fix. Releases older than v6.1.0 only produce rejected solutions</li>\n<li>Open <strong>Device Info</strong> and run <strong>Detect CPU topology</strong> (stop mining first)</li>\n<li>If the suggestion is <code>oryon1</code>, install that build from GitHub</li>\n<li>After switching the build, <strong>restart mining</strong> so the new binary applies</li>\n</ul><p>\n\n</p><h2>Download</h2><p>\n\n</p><p>Use the button below or\n<a href=\"https://github.com/pangz-lab/verus_miner-release/releases\">open the GitHub releases page</a>.</p><p>\n\n</p><p>Happy hashing &mdash; and thank you for supporting the Verus Coin community.</p>",
+            "content": "<h1>VerusMiner v6.3.0 - Added support to some mining pools + new features and minor UI improvements</h1>\n<p></p>\n</p><p>Thanks for mining with us. <strong>A new update is released.</strong> It adds support for new mining pools, an easier way to get CPU-specific builds, and several UI improvements.</p><p>\n\n</p><h2>What's new</h2><p>\n\n</p><h2>New mining pool support</h2><p>\n</p><p>We have expanded your pool options to make connecting easier:</p><p>\n\n</p><ul>\n<li><strong>Vipor Pool</strong> — Added connection support for the Vipor mining pool</li>\n<li><strong>Solopool</strong> — Added Solopool directly to the pool selection list</li>\n</ul><p>\n\n</p><h2>Easy CPU-specific builds</h2><p>\n</p><p>You no longer have to hunt down the right binary manually. A new <strong>App builds</strong> feature has been added to the menu so you can easily find and download the specific build optimized for your device's CPU.</p><p>\n\n</p><h2>Home screen & UI improvements</h2><p>\n</p><p>We cleaned up the interface and added more useful stats at a glance:</p><p>\n\n</p><ul>\n<li><strong>APH Reporting</strong> — Added APH (Accepted Per Hour) to the reporting card on the Home screen</li>\n<li><strong>Easy Sharing</strong> — Added a share button so you can easily share the app with others</li>\n<li><strong>UI Standardization</strong> — Standardized UI components across the theme and menu for a cleaner, more consistent look</li>\n</ul><p>\n\n</p><h2>Download</h2><p>\n\n</p><p>Use the button below or\n<a href=\"https://github.com/pangz-lab/verus_miner-release/releases\">open the GitHub releases page</a>.</p><p>\n\n</p><p>Happy hashing — and thank you for supporting the Verus Coin community.</p>\n",
             "uri": "https://github.com/pangz-lab/verus_miner-release/releases",
             "published": {
                 "by": "Pangz",
-                "date": "2026-12-05T15:26:00"
+                "date": "2026-12-12T11:14:51"
             }
         }
     ]
